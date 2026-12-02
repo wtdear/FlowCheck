@@ -13,7 +13,7 @@ using System.Windows.Media.Imaging;
 using System.Windows.Navigation;
 using System.Windows.Shapes;
 
-namespace FlowCheck
+namespace FlowCheck.Views
 {
     /// <summary>
     /// Логика взаимодействия для MainWindow.xaml
@@ -23,6 +23,11 @@ namespace FlowCheck
         public MainWindow()
         {
             InitializeComponent();
+        }
+
+        private void Navbar_Loaded(object sender, RoutedEventArgs e)
+        {
+
         }
     }
 }

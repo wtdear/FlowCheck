@@ -1,0 +1,22 @@
+﻿<Window x:Class="FlowCheck.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FlowCheck"
+        xmlns:views="clr-namespace:FlowCheck.Views"
+        mc:Ignorable="d"
+        Title="FlowCheck" Height="450" Width="800">
+
+    <Grid>
+        <!-- Navbar ( top pannel ) -->
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <views:Navbar Grid.Row="0"/>
+
+        <ContentControl Grid.Column="1" x:Name="ContentHost"/>
+    </Grid>
+</Window>
