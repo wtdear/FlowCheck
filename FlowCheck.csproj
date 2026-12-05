@@ -55,12 +55,28 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Compile Include="Models\AppData.cs" />
     <Compile Include="Models\Flower.cs" />
     <Compile Include="Models\NavActions.cs" />
     <Compile Include="Models\Room.cs" />
     <Compile Include="Models\Schedule.cs" />
-    <Compile Include="Views\Navbar.xaml.cs">
+    <Compile Include="Views\Panels\Navbar.xaml.cs">
       <DependentUpon>Navbar.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Panels\Sidebar.xaml.cs">
+      <DependentUpon>Sidebar.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Screens\Flowers.xaml.cs">
+      <DependentUpon>Flowers.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Screens\Home.xaml.cs">
+      <DependentUpon>Home.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Screens\Rooms.xaml.cs">
+      <DependentUpon>Rooms.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Views\Screens\Schedules.xaml.cs">
+      <DependentUpon>Schedules.xaml</DependentUpon>
     </Compile>
     <Page Include="Views\MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
@@ -74,7 +90,22 @@
       <DependentUpon>MainWindow.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
-    <Page Include="Views\Navbar.xaml">
+    <Page Include="Views\Panels\Navbar.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\Panels\Sidebar.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\Screens\Flowers.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\Screens\Home.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\Screens\Rooms.xaml">
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Views\Screens\Schedules.xaml">
       <Generator>MSBuild:Compile</Generator>
     </Page>
   </ItemGroup>
@@ -265,6 +296,7 @@
     <Resource Include="assets\fonts\TikTokSans_SemiExpanded-Medium.ttf" />
     <Resource Include="assets\fonts\TikTokSans_SemiExpanded-Regular.ttf" />
     <Resource Include="assets\fonts\TikTokSans_SemiExpanded-SemiBold.ttf" />
+    <None Include="Data\data.json" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -279,11 +311,10 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include=".gitignore" />
+    <Resource Include="assets\images\logo.png" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="ViewModels\" />
-    <Folder Include="Views\Pages\" />
-    <Folder Include="Views\Sidebars\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

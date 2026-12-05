@@ -11,6 +11,5 @@ namespace FlowCheck.Models
         public int RoomId { get; set; }
         public string Name { get; set; }
         public string Description { get; set; } = null;
-        public List<Flower> Flowers { get; set; } = new List<Flower>();
     }
 }

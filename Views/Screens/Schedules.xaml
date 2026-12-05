@@ -1,0 +1,39 @@
+<UserControl x:Class="FlowCheck.Views.Schedules"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:FlowCheck"
+        mc:Ignorable="d"
+        Height="70">
+
+    <Border Background="#C86D51" Opacity="0.7" Padding="10">
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="Auto"/>
+            </Grid.ColumnDefinitions>
+
+            <StackPanel x:Name="LogoPanel"
+                        HorizontalAlignment="Left"
+                        Margin="0,0,12,0"
+                        VerticalAlignment="Center">
+
+                <Image Source="../assets/images/logo.png" 
+                       Height="50" 
+                       Margin="10,0,0,0"/>
+            </StackPanel>
+
+            <StackPanel x:Name="NavPanel" 
+                Orientation="Horizontal" 
+                HorizontalAlignment="Right"
+                VerticalAlignment="Center">
+
+                <Button x:Name="HomeButton" Content="Home" Style="{StaticResource NavButton}"/>
+                <Button x:Name="RoomsButton" Content="Rooms" Style="{StaticResource NavButton}"/>
+                <Button x:Name="FlowersButton" Content="Flowers" Style="{StaticResource NavButton}"/>
+                <Button x:Name="SchedulesButton"  Content="Schedules" Style="{StaticResource NavButton}"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</UserControl>
